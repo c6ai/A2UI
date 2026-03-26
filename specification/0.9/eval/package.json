@@ -36,7 +36,7 @@
     "@genkit-ai/google-cloud": "^1.27.0",
     "@genkit-ai/google-genai": "^1.27.0",
     "@types/js-yaml": "^4.0.9",
-    "ajv": "^8.17.1",
+    "ajv": "^8.18.0",
     "ajv-formats": "^3.0.1",
     "genkit": "^1.27.0",
     "genkitx-anthropic": "^0.25.0",
