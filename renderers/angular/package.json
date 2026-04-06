@@ -11,15 +11,15 @@
   },
   "peerDependencies": {
     "@angular/common": "^21.0.0",
-    "@angular/core": "^21.0.0",
+    "@angular/core": "^21.2.7",
     "@angular/platform-browser": "^21.0.0"
   },
   "devDependencies": {
-    "@angular/build": "^21.0.2",
-    "@angular/cli": "^21.0.2",
-    "@angular/compiler": "^21.0.0",
-    "@angular/compiler-cli": "^21.0.3",
-    "@angular/core": "^21.0.0",
+    "@angular/build": "^21.2.6",
+    "@angular/cli": "^21.2.6",
+    "@angular/compiler": "^21.2.7",
+    "@angular/compiler-cli": "^21.2.7",
+    "@angular/core": "^21.2.7",
     "@types/express": "^5.0.1",
     "@types/jasmine": "~5.1.0",
     "@types/markdown-it": "^14.1.2",
